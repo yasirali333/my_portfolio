@@ -57,8 +57,8 @@ body {
   }
 
   .btn-primary {
-    @apply relative inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-semibold text-sm
-      bg-gradient-to-r from-primary to-secondary text-white shadow-glow
+    @apply relative inline-flex items-center gap-2 px-7 py-3.5 rounded-full  text-sm
+      bg-gradient-to-r from-primary to-secondary text-gray-800 font-bold shadow-glow
       transition-transform duration-300 hover:scale-105 active:scale-95;
   }
 

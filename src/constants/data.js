@@ -37,7 +37,7 @@ export const NAV_LINKS = [
 export const SOCIALS = [
   { label: "GitHub", href: "https://github.com/yasirali333", icon: FaGithub },
   { label: "LinkedIn", href: "https://linkedin.com/in/yasiralisarki", icon: FaLinkedin },
-  { label: "Email", href: "yasirsarki512@gmail.com", icon: HiOutlineMail },
+  // { label: "Email", href: "yasirsarki512@gmail.com", icon: HiOutlineMail },
 ];
 
 export const TYPED_ROLES = [
@@ -68,7 +68,7 @@ export const SKILLS = {
     { name: "Node.js", icon: FaNodeJs },
     { name: "Express.js", icon: SiExpress },
     { name: "MongoDB", icon: SiMongodb },
-    { name: "Python", icon: FaPython },
+    // { name: "Python", icon: FaPython },
   ],
   Tools: [
     { name: "Git", icon: FaGitAlt },
@@ -163,7 +163,7 @@ export const PROJECTS = [
   },
   {
     title: "Task Tracker Lite",
-    subtitle: "Full-Stack Task Manager",
+    subtitle: "Full Stack Task Manager",
     image: "https://placehold.co/640x420/0A0E0C/22C55E?text=Task+Tracker",
     tags: ["MERN", "Authentication", "CRUD"],
     liveUrl: "#",

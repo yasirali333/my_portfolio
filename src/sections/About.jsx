@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import SectionHeading from "../components/SectionHeading";
 import useCountUp from "../hooks/useCountUp";
 import { STATS } from "../constants/data";
+import yasir from "../assets/yasir.jpeg";
 
 function StatCard({ label, value, suffix }) {
   const { ref, value: current } = useCountUp(value);
@@ -31,7 +32,7 @@ export default function About() {
         >
           <div className="relative rounded-3xl overflow-hidden glass-card p-3">
             <img
-              src="https://placehold.co/560x420/0A0E0C/16C172?text=Working+Setup"
+              src={yasir}
               alt="Yasir Ali working at a desk"
               className="w-full h-full object-cover rounded-2xl"
               loading="lazy"
@@ -48,7 +49,7 @@ export default function About() {
           <div className="glass-card p-8 mb-8">
             <p className="text-text-muted leading-relaxed">
               React-focused MERN Stack Developer with 2+ years of experience building
-              production-ready web applications across climate tech, edtech, and real
+              production ready web applications across climate tech, edtech, and real
               estate. Skilled in React.js, Next.js, TypeScript, Node.js, MongoDB, and
               Tailwind CSS. Passionate about building scalable, clean, and beautiful
               user experiences.

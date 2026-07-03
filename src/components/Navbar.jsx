@@ -72,13 +72,13 @@ export default function Navbar() {
           </ul>
 
           <div className="flex items-center gap-3">
-            <button
+            {/* <button
               onClick={toggleTheme}
               aria-label="Toggle dark mode"
               className="hidden sm:flex w-9 h-9 items-center justify-center rounded-full glass hover:border-accent/60 transition-colors"
             >
               {isDark ? <HiOutlineMoon size={16} /> : <HiOutlineSun size={16} />}
-            </button>
+            </button> */}
             <button
               onClick={() => setMenuOpen(true)}
               aria-label="Open menu"

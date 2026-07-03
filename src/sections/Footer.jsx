@@ -12,11 +12,15 @@ export default function Footer() {
           transition={{ duration: 0.5 }}
         >
           <p className="font-display font-bold text-xl mb-2">
-            Yasir<span className="gradient-text">.dev</span>
+            Yasir<span className="gradient-text"> Ali</span>
           </p>
           <p className="text-text-muted text-sm">
             React Developer building clean, scalable frontend experiences.
           </p>
+          <br/>
+          <span className="text-text-muted text-sm">
+            Email: yasirsarki512@gmail.com
+          </span>
         </motion.div>
 
         <motion.div

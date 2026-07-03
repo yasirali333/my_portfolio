@@ -45,13 +45,13 @@ export default function Hero() {
             <span ref={typedRef} className="text-white" />
           </div>
           <p className="text-text-muted leading-relaxed max-w-md mb-8">
-            Hi, I'm Yasir Ali, a React-focused MERN stack developer based in
-            Karachi. I build fast, clean, production-ready web apps —
+            Hi, I'm Yasir Ali, a React focused MERN stack developer based in
+            Karachi. I build fast, clean, production ready web apps,
             welcome to my portfolio.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 mb-10">
-            <a href="#projects" className="btn-primary">
+            <a href="#projects" className="btn-primary ">
               View Portfolio
             </a>
             <a href="/resume.pdf" download className="btn-outline">
